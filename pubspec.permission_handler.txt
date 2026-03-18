@@ -1,0 +1,2 @@
+# Add permission_handler for Android 13+ notification permission
+permission_handler: ^11.3.1

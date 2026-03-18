@@ -1,0 +1,2 @@
+# Add flutter_local_notifications for debt reminders
+flutter_local_notifications: ^17.1.0
